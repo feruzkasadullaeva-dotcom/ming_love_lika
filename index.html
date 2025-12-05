@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Для Лики от Минг </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Лика 💜 Минг</h1>
+    <p class="subtitle">Наши отношения — как мир Minecraft: бесконечные приключения вместе!</p>
+    <a href="#story" class="cta">Читать поздравление</a>
+  </header>
+
+  <section id="story" class="section">
+    <h2>От Минг для Лики</h2>
+    <p>
+      Лика, ты — мой самый драгоценный алмаз 💎.
+      С тобой каждый день — как новый квест на сервере MineToday.
+      Пусть наш мир будет таким же ярким, как фиолетовое небо над Minecraft.
+    </p>
+  </section>
+
+  <section id="server" class="section">
+    <h2>Наш сервер — MineToday</h2>
+    <p>Здесь начались наши приключения. Этот сервер — символ нашей дружбы и любви.</p>
+    <img src="minetoday.png" alt="MineToday сервер">
+  </section>
+
+  <section id="memories" class="section">
+    <h2>Наши воспоминания</h2>
+    <div class="gallery">
+      <img src="photo1.png" alt="Мы вместе в Майнкрафте и мы тут спим)">
+      <img src="photo2.png" alt="А тут мы в звонке в месте) не забываемо :3">
+        <img src="photo3.png" alt="А тут мы  в топочке стоим)">
+      <img src="photo4.png" alt="Тут ты апаешь лвл)">
+        <img src="photo5.png" alt="А тут мы стобой раньше когда были пупсиками) а щас мега пупсики хы))">
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Сюрприз</h2>
+    <button class="heart-btn" onclick="showSecret()">💜</button>
+    <div id="secret" class="secret" style="display:none;">
+      Лика, я люблю тебя больше, чем все алмазы в Minecraft 💜
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>С любовью, Минг</p>
+  </footer>
+
+  <script>
+    function showSecret() {
+      document.getElementById("secret").style.display = "block";
+    }
+  </script>
+</body>
+</html>
